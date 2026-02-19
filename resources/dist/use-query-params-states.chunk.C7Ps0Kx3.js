@@ -1,0 +1,1 @@
+import{b as r}from"./index.chunk.B7PrTncH.js";import{r as s}from"./router.chunk.D6mKOgts.js";import{i as a,bs as e}from"./main.chunk._VMx_Ndt.js";const u=u=>{const[m,n]=r(u),o=s.useCallback(r=>a(r)?r(m):m,[m]),c=s.useCallback(r=>{const s=e(r).reduce((r,[s,a])=>({...r,[s]:a||null}),{});n(s)},[n]);return{params:m,setParams:n,readQueryParams:o,syncQueryParams:c}};export{u};
