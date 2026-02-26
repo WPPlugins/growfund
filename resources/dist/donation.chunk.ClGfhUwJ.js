@@ -1,1 +1,0 @@
-import{c as e}from"./router.chunk.D6mKOgts.js";import{N as a,O as r}from"./main.chunk._VMx_Ndt.js";const t=t=>e({queryKey:["DonationReceipt",t],queryFn:()=>(e=>a.get(r.DONATION_RECEIPT(e)).then(e=>e.data))(t)}),n=t=>e({queryKey:["eCard",t],queryFn:()=>(e=>a.get(r.ECard(e)).then(e=>e.data))(t)});export{n as a,t as u};
