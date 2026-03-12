@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'themeum/growfund',
-        'pretty_version' => 'v1.0.8',
-        'version' => '1.0.8.0',
-        'reference' => 'd81bb011ca2044636d1546ba9427a371e87642de',
+        'pretty_version' => 'v1.0.9',
+        'version' => '1.0.9.0',
+        'reference' => 'e41cb634dbddae8b99c2ea39379ed1e6db142a42',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'themeum/growfund' => array(
-            'pretty_version' => 'v1.0.8',
-            'version' => '1.0.8.0',
-            'reference' => 'd81bb011ca2044636d1546ba9427a371e87642de',
+            'pretty_version' => 'v1.0.9',
+            'version' => '1.0.9.0',
+            'reference' => 'e41cb634dbddae8b99c2ea39379ed1e6db142a42',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
