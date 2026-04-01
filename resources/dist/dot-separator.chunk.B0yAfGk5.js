@@ -1,0 +1,1 @@
+import{a,j as r}from"./router.chunk.YsRm4bSN.js";import{c as s}from"./main.chunk.FI593Q48.js";const o=a.forwardRef(({className:a,...o},e)=>r.jsx("span",{ref:e,...o,className:s("growfund-size-1 growfund-bg-icon-disabled growfund-rounded-full",a)}));o.displayName="DotSeparator";export{o as D};

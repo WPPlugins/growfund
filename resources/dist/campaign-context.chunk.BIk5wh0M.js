@@ -1,0 +1,1 @@
+import{r as a,j as e}from"./router.chunk.YsRm4bSN.js";const r=a.createContext(null),n=()=>{const e=a.use(r);if(!e)throw new Error("useCampaign must be used within a CampaignProvider");return e},t=({children:n,campaign:t})=>{const[s,u]=a.useState(t);return e.jsx(r,{value:{campaign:s,updateCampaign:u},children:n})};export{t as C,n as u};
