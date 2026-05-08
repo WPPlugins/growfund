@@ -1,1 +1,0 @@
-import{r,j as s}from"./router.chunk.YsRm4bSN.js";import{_ as __}from"./wordpress.chunk.BVds2GcU.js";import{c as o}from"./main.chunk.BTC43lfd.js";const a=r.forwardRef(({className:r,...a},e)=>s.jsx("div",{className:o("growfund-pro-badge",r),...a,ref:e,children:__("Pro","growfund")}));export{a as P};
