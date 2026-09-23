@@ -315,6 +315,7 @@ class ComposerStaticInit5dfbceb223703b0ee2536d0f54b53331
         'Growfund\\Hooks\\Actions\\NewUserRegistered' => __DIR__ . '/../..' . '/src/Hooks/Actions/NewUserRegistered.php',
         'Growfund\\Hooks\\Actions\\NewUserSave' => __DIR__ . '/../..' . '/src/Hooks/Actions/NewUserSave.php',
         'Growfund\\Hooks\\Actions\\OnboardingCompleted' => __DIR__ . '/../..' . '/src/Hooks/Actions/OnboardingCompleted.php',
+        'Growfund\\Hooks\\Actions\\PageTrashed' => __DIR__ . '/../..' . '/src/Hooks/Actions/PageTrashed.php',
         'Growfund\\Hooks\\Actions\\PluginUpdateAction' => __DIR__ . '/../..' . '/src/Hooks/Actions/PluginUpdateAction.php',
         'Growfund\\Hooks\\Actions\\RegisterAdminMenu' => __DIR__ . '/../..' . '/src/Hooks/Actions/RegisterAdminMenu.php',
         'Growfund\\Hooks\\Actions\\RegisterAjaxRouter' => __DIR__ . '/../..' . '/src/Hooks/Actions/RegisterAjaxRouter.php',

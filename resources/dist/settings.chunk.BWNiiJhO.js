@@ -1,1 +1,0 @@
-import{A as o,ay as n}from"./main.chunk.N-eZ2ybB.js";function a(a,r){return r===o.Payment?{...a,payments:Array.isArray(a.payments)?a.payments.map(o=>({...o,config:{...o.config,logo:n(o.config.logo)?o.config.logo.id.toString():o.config.logo}})):[]}:a}function r(o){return o.toLowerCase().replace(/\s+/g,"-")}export{r as g,a as p};

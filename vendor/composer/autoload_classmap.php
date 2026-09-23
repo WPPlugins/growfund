@@ -290,6 +290,7 @@ return array(
     'Growfund\\Hooks\\Actions\\NewUserRegistered' => $baseDir . '/src/Hooks/Actions/NewUserRegistered.php',
     'Growfund\\Hooks\\Actions\\NewUserSave' => $baseDir . '/src/Hooks/Actions/NewUserSave.php',
     'Growfund\\Hooks\\Actions\\OnboardingCompleted' => $baseDir . '/src/Hooks/Actions/OnboardingCompleted.php',
+    'Growfund\\Hooks\\Actions\\PageTrashed' => $baseDir . '/src/Hooks/Actions/PageTrashed.php',
     'Growfund\\Hooks\\Actions\\PluginUpdateAction' => $baseDir . '/src/Hooks/Actions/PluginUpdateAction.php',
     'Growfund\\Hooks\\Actions\\RegisterAdminMenu' => $baseDir . '/src/Hooks/Actions/RegisterAdminMenu.php',
     'Growfund\\Hooks\\Actions\\RegisterAjaxRouter' => $baseDir . '/src/Hooks/Actions/RegisterAjaxRouter.php',
