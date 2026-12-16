@@ -541,6 +541,7 @@ return array(
     'Growfund\\Supports\\Template' => $baseDir . '/src/Supports/Template.php',
     'Growfund\\Supports\\TermMeta' => $baseDir . '/src/Supports/TermMeta.php',
     'Growfund\\Supports\\Terms' => $baseDir . '/src/Supports/Terms.php',
+    'Growfund\\Supports\\Translator' => $baseDir . '/src/Supports/Translator.php',
     'Growfund\\Supports\\Url' => $baseDir . '/src/Supports/Url.php',
     'Growfund\\Supports\\User' => $baseDir . '/src/Supports/User.php',
     'Growfund\\Supports\\UserMeta' => $baseDir . '/src/Supports/UserMeta.php',

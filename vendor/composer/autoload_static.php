@@ -566,6 +566,7 @@ class ComposerStaticInit5dfbceb223703b0ee2536d0f54b53331
         'Growfund\\Supports\\Template' => __DIR__ . '/../..' . '/src/Supports/Template.php',
         'Growfund\\Supports\\TermMeta' => __DIR__ . '/../..' . '/src/Supports/TermMeta.php',
         'Growfund\\Supports\\Terms' => __DIR__ . '/../..' . '/src/Supports/Terms.php',
+        'Growfund\\Supports\\Translator' => __DIR__ . '/../..' . '/src/Supports/Translator.php',
         'Growfund\\Supports\\Url' => __DIR__ . '/../..' . '/src/Supports/Url.php',
         'Growfund\\Supports\\User' => __DIR__ . '/../..' . '/src/Supports/User.php',
         'Growfund\\Supports\\UserMeta' => __DIR__ . '/../..' . '/src/Supports/UserMeta.php',
